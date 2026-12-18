@@ -1,0 +1,18 @@
+# ICC2 run outputs
+nlib/
+reports/
+*.log
+*.rpt
+command.log
+CLIBs/
+z_icvDRC_run/
+ORCA_TOP.fp/
+ORCA_TOP.fp.dc
+port_dump/
+VA_dump/
+macro_dump/
+cts_leq_set.tcl
+
+# Licensed lab-kit and PDK data (not redistributed)
+Data_In/
+ref/
